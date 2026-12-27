@@ -27,7 +27,9 @@
 
 <h3 align="center">🛠️ Tech Stack</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,java,spring,python,mysql,kafka,docker,jenkins,githubactions,git&perline=10" alt="Tech Stack" />
+  <a href="#-tech-stack">
+    <img src="https://skillicons.dev/icons?i=aws,java,spring,python,mysql,kafka,docker,jenkins,githubactions,git&perline=10" alt="Tech Stack" />
+  </a>
 </p>
 
 <hr>
