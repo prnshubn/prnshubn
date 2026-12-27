@@ -41,19 +41,6 @@
 
 <hr>
 
-<h3 align="center">🌐 Find me on</h3>
-<p align="center">
-  <a href="https://auth.geeksforgeeks.org/user/prnshubn/practice">
-    <img src="https://cdn.simpleicons.org/geeksforgeeks/2F8D46" alt="GeeksForGeeks" width="48" height="48" style="margin-right: 10px;">
-  </a>
-  <a href="https://leetcode.com/prnshubn">
-    <img src="https://cdn.simpleicons.org/leetcode/FFA116" alt="LeetCode" width="48" height="48" style="margin-right: 10px;">
-  </a>
-  <a href="https://open.spotify.com/user/oqeufpwbisl8f6soy9de0ox9h?si=57e9a2395d7d4f60">
-    <img src="https://cdn.simpleicons.org/spotify/1DB954" alt="Spotify" width="48" height="48">
-  </a>
-</p>
-
 <h3 align="center">📫 Reach me via</h3>
 <p align="center">
   <a href="https://www.linkedin.com/in/prnshubn">
