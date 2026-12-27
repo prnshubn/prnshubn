@@ -27,16 +27,18 @@
 
 <h3 align="center">🛠️ Tech Stack</h3>
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=aws,java,spring,python,mysql,kafka,docker,jenkins,githubactions,git&perline=10" alt="Tech Stack" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=aws,java,spring,python,mysql,kafka,docker,jenkins,githubactions,git&perline=10" alt="Tech Stack" />
 </p>
 
 <hr>
 
 <h3 align="center">📈 GitHub Consistency</h3>
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=prnshubn&theme=react&hide_border=true&background=0D1117" alt="GitHub Streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=prnshubn&theme=react&hide_border=true&background=0D1117" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=prnshubn&theme=default&hide_border=true" />
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=prnshubn&theme=default&hide_border=true" alt="GitHub Streak" />
+  </picture>
 </p>
 
 <hr>
