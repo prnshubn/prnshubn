@@ -36,11 +36,12 @@
 
 <h3 align="center">📈 GitHub Consistency</h3>
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=prnshubn&theme=react&hide_border=true&background=0D1117" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=prnshubn&theme=default&hide_border=true" />
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=prnshubn&theme=default&hide_border=true" alt="GitHub Streak" />
-  </picture>
+  <a href="#-github-consistency">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=prnshubn&theme=react&hide_border=true&background=0D1117" />
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=prnshubn&theme=default&hide_border=true" alt="GitHub Streak" />
+    </picture>
+  </a>
 </p>
 
 <hr>
