@@ -1,6 +1,6 @@
 <h1 align="center">Hi there, I'm Priyanshu! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"></h1>
 
-<h3 align="center">Cloud-native software engineer building next-gen fintech products</h3>
+<h3 align="center">Backend systems, cloud architecture, and making messy workflows boring</h3>
 
 <p align="center">
   <a href="https://www.overleaf.com/read/xjftwmmwhygc#1e1e00">
@@ -12,8 +12,8 @@
 
 ### 👨‍💻 About Me
 
-* Software engineer at [Ginmon](https://www.ginmon.de/), building next-gen fintech products.
-* Pursuing an [MEng - Information Technology](https://www.frankfurt-university.de/en/start/information-technology-meng) at the [Frankfurt University of Applied Sciences](https://www.frankfurt-university.de/en/start).
+* Software engineer at [Ginmon](https://www.ginmon.de/), working on REST APIs, external integrations, and LLM workflows with Quarkus on AWS.
+* Pursuing an [MEng – Information Technology](https://www.frankfurt-university.de/en/start/information-technology-meng) at the [Frankfurt University of Applied Sciences](https://www.frankfurt-university.de/en/start).
 * Previously, I was a Project Engineer at [Wipro](https://www.wipro.com/), where I led the migration of several legacy services from TIBCO to Spring Boot and Spring Batch for one of the largest banks in the USA.
 * [AWS Certified Solutions Architect Associate (SAA-C03)](https://www.credly.com/badges/5b770ca8-4c05-4142-9846-1d272740ab44/public_link), focused on event-driven, cloud-native backend systems on AWS.
 <hr>
@@ -51,7 +51,7 @@
   <a href="https://www.linkedin.com/in/prnshubn">
     <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn">
   </a>
-  <a href="mailto:priyanshu.banerjee1311@gmail.com?subject=Hello%20Priyanshu,%20from%20your%20GitHub%20profile">
+  <a href="mailto:pribandyopadhyay@gmail.com?subject=Hello%20Priyanshu,%20from%20your%20GitHub%20profile">
     <img src="https://skillicons.dev/icons?i=gmail" alt="Gmail">
   </a>
   <a href="https://x.com/prnshubn">
